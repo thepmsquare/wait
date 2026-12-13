@@ -1,5 +1,10 @@
 # changelog
 
+## v1.14.0
+
+- 🔐 keep users signed in with a persistent, sliding one-year session and
+  remove the remember-me checkbox from the login form.
+
 ## v1.13.0
 
 - ui: refresh Material 3 styling (spacing, elevation, focus rings, dark mode,

@@ -211,6 +211,11 @@ ACCOUNT_DEFAULT_HTTP_PROTOCOL = "http" if DEBUG else "https"
 ACCOUNT_LOGIN_ON_SIGNUP = True
 ACCOUNT_LOGOUT_ON_GET = False
 SOCIALACCOUNT_LOGIN_ON_GET = True
+# Keep authenticated sessions for up to a year, refreshing the expiry during
+# active use. Allauth's remember field is disabled so login has no opt-in step.
+SESSION_COOKIE_AGE = 60 * 60 * 24 * 365
+SESSION_SAVE_EVERY_REQUEST = True
+ACCOUNT_SESSION_REMEMBER = True
 
 # Email (used by allauth password reset). Console backend by default; configure
 # SMTP through the environment to actually deliver mail.
